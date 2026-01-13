@@ -1,0 +1,13 @@
+syntax = proto3
+
+service LcmsAnalyserService {
+
+
+    rpc LcmsSaveResultShapefile message lcsms   result ;
+
+}
+
+
+lcmssaveresultshapefile { 
+
+}

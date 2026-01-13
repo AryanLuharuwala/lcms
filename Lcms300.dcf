@@ -1,0 +1,38 @@
+/
+/
+/
+[CAMERA_NAME]
+Generic Device
+[CONFIG_FILE]
+50CF
+RADIENTCXP
+Friday, November 27, 2015 11:29:16
+[INFO_FILE_REV]
+10.01.969.3
+RADIENTCXP
+[REG_DIGIT]
+INFO_TYPE                                                             2
+[STANDARD_FEATURES]
+ENUM_ConnectionConfig                                                 "CONNECTION4SPEED6250"
+BOOL_PrstEnable                                                       "True"
+BOOL_PulseDrainEnable                                                 "True"
+INT_AcquisitionFrameRate                                              "500"
+INT_ExposureTime                                                      "32"
+INT_OffsetX                                                           "0"
+INT_OffsetY                                                           "0"
+INT_Width                                                             "2336"
+INT_Height                                                            "1728"
+ENUM_TriggerSource                                                    "CXPTrigger"
+ENUM_TriggerActivation                                                "RisingEdge"
+ENUM_TriggerMode                                                      "On"
+ENUM_ExposureMode                                                     "Timed"
+ENUM_TestImageSelector                                                "Off"
+ENUM_PixelFormat                                                      "Mono8"
+ENUM_FilterMode                                                       "RAW"
+ENUM_FixedPatternNoiseReduction                                       "Off"
+BOOL_InfoFieldFrameCounterEnable                                      "True"
+BOOL_InfoFieldTimeStampEnable                                         "True"
+BOOL_InfoFieldRoiEnable                                               "True"
+[STANDARD_FEATURES_DIGITIZER]
+INT_M_GRAB_TIMEOUT                                                    "-1"
+[EOF]
